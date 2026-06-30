@@ -1,0 +1,353 @@
+[
+  {
+    "candidate_id": "CAND-1001",
+    "full_name": "Aditi Sharma",
+    "primary_email": "aditi.sharma@gmail.com",
+    "emails": [
+      "aditi.sharma@gmail.com"
+    ],
+    "primary_phone": "+919876543210",
+    "location": {
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "country": "IN"
+    },
+    "links": [
+      {
+        "url": "https://linkedin.com/in/aditisharma",
+        "type": "linkedin"
+      }
+    ],
+    "headline": "Senior Backend Engineer @ Razorpay",
+    "years_experience": 5.0,
+    "skills": [
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "System Design"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Razorpay",
+        "title": "Senior Backend Engineer",
+        "start_date": "2021-01",
+        "end_date": null
+      },
+      {
+        "company": "Flipkart",
+        "title": "Backend Engineer",
+        "start_date": "2018-06",
+        "end_date": "2020-12"
+      }
+    ],
+    "education": [
+      {
+        "school": "IIT Delhi",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "grad_year": "2018"
+      }
+    ],
+    "provenance": {
+      "full_name": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "location": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "headline": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "years_experience": [
+        "recruiter_csv"
+      ],
+      "emails": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "phones": [
+        "recruiter_csv"
+      ],
+      "links": [
+        "linkedin"
+      ],
+      "skills": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "experience": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "education": [
+        "linkedin",
+        "recruiter_csv"
+      ]
+    },
+    "overall_confidence": 0.7625,
+    "field_confidence": {
+      "emails": 0.85,
+      "phones": 0.5,
+      "headline": 0.85,
+      "experience": 0.85,
+      "education": 0.85,
+      "skills": 0.85,
+      "location": 0.85,
+      "links": 0.5
+    }
+  },
+  {
+    "candidate_id": "CAND-1002",
+    "full_name": "Rohan Verma",
+    "primary_email": "rohan.verma@yahoo.com",
+    "emails": [
+      "rohan.verma@yahoo.com"
+    ],
+    "primary_phone": "+919876512345",
+    "location": {
+      "city": "Pune",
+      "region": "Maharashtra",
+      "country": "IN"
+    },
+    "links": [
+      {
+        "url": "https://linkedin.com/in/rohanverma",
+        "type": "linkedin"
+      }
+    ],
+    "headline": "Software Engineer II @ Infosys",
+    "years_experience": 3.0,
+    "skills": [
+      {
+        "name": "Java"
+      },
+      {
+        "name": "C++"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "Docker"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Infosys",
+        "title": "Software Engineer II",
+        "start_date": "2020-03",
+        "end_date": null
+      },
+      {
+        "company": "Infosys",
+        "title": "Software Engineer",
+        "start_date": "2020-03",
+        "end_date": "2022-12"
+      }
+    ],
+    "education": [
+      {
+        "school": "VIT Vellore",
+        "degree": "B.E",
+        "field_of_study": "Information Technology",
+        "grad_year": "2019"
+      }
+    ],
+    "provenance": {
+      "full_name": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "location": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "headline": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "years_experience": [
+        "recruiter_csv"
+      ],
+      "emails": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "phones": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "links": [
+        "linkedin"
+      ],
+      "skills": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "experience": [
+        "linkedin",
+        "recruiter_csv"
+      ],
+      "education": [
+        "recruiter_csv"
+      ]
+    },
+    "overall_confidence": 0.78,
+    "field_confidence": {
+      "emails": 0.85,
+      "phones": 0.85,
+      "headline": 0.85,
+      "experience": 0.85,
+      "education": 0.5,
+      "skills": 0.85,
+      "location": 0.85,
+      "links": 0.5
+    }
+  },
+  {
+    "candidate_id": "CAND-1003",
+    "full_name": null,
+    "primary_email": "priya123@hotmail.com",
+    "emails": [
+      "priya123@hotmail.com"
+    ],
+    "primary_phone": null,
+    "location": null,
+    "links": [],
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "React"
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": {
+      "emails": [
+        "recruiter_csv"
+      ],
+      "skills": [
+        "recruiter_csv"
+      ]
+    },
+    "overall_confidence": 0.15,
+    "field_confidence": {
+      "emails": 0.5,
+      "phones": 0.0,
+      "headline": 0.0,
+      "experience": 0.0,
+      "education": 0.0,
+      "skills": 0.5,
+      "location": 0.0,
+      "links": 0.0
+    }
+  },
+  {
+    "candidate_id": "GEN-0004",
+    "full_name": "Karan Mehta",
+    "primary_email": "karan.mehta@outlook.com",
+    "emails": [
+      "karan.mehta@outlook.com"
+    ],
+    "primary_phone": "+919123456780",
+    "location": {
+      "city": "Hyderabad",
+      "region": null,
+      "country": "IN"
+    },
+    "links": [
+      {
+        "url": "https://linkedin.com/in/karanmehta",
+        "type": "linkedin"
+      },
+      {
+        "url": "https://github.com/karanm",
+        "type": "github"
+      }
+    ],
+    "headline": "Frontend Engineer",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "JavaScript"
+      },
+      {
+        "name": "React"
+      },
+      {
+        "name": "CSS"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Swiggy",
+        "title": "Frontend Engineer",
+        "start_date": "2022-07",
+        "end_date": null
+      }
+    ],
+    "education": [
+      {
+        "school": "NIT Trichy",
+        "degree": "B.Tech",
+        "field_of_study": "Electronics",
+        "grad_year": "2021"
+      }
+    ],
+    "provenance": {
+      "full_name": [
+        "linkedin"
+      ],
+      "location": [
+        "linkedin"
+      ],
+      "headline": [
+        "linkedin"
+      ],
+      "emails": [
+        "linkedin"
+      ],
+      "phones": [
+        "linkedin"
+      ],
+      "links": [
+        "linkedin"
+      ],
+      "skills": [
+        "linkedin"
+      ],
+      "experience": [
+        "linkedin"
+      ],
+      "education": [
+        "linkedin"
+      ]
+    },
+    "overall_confidence": 0.5,
+    "field_confidence": {
+      "emails": 0.5,
+      "phones": 0.5,
+      "headline": 0.5,
+      "experience": 0.5,
+      "education": 0.5,
+      "skills": 0.5,
+      "location": 0.5,
+      "links": 0.5
+    }
+  }
+]

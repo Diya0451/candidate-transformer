@@ -1,0 +1,85 @@
+[
+  {
+    "profile_id": "li-9001",
+    "name": "Aditi Sharma",
+    "contact": {
+      "email": "aditi.sharma@gmail.com",
+      "phone": null
+    },
+    "geo": "Bengaluru, Karnataka, India",
+    "headline": "Senior Backend Engineer @ Razorpay",
+    "links": ["https://linkedin.com/in/aditisharma"],
+    "skills": ["Node JS", "Python", "SQL", "System Design"],
+    "positions": [
+      {
+        "company": "Razorpay",
+        "title": "Senior Backend Engineer",
+        "start": "Jan 2021",
+        "end": "Present"
+      },
+      {
+        "company": "Flipkart",
+        "title": "Backend Engineer",
+        "start": "Jun 2018",
+        "end": "Dec 2020"
+      }
+    ],
+    "education": [
+      {
+        "school": "IIT Delhi",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "end_year": 2018
+      }
+    ]
+  },
+  {
+    "profile_id": "li-9002",
+    "name": "Rohan  Verma",
+    "contact": {
+      "email": "Rohan.Verma@Yahoo.com",
+      "phone": "+919876512345"
+    },
+    "geo": "Pune, Maharashtra, India",
+    "headline": "Software Engineer II @ Infosys",
+    "links": ["https://linkedin.com/in/rohanverma"],
+    "skills": ["Java", "C++", "Git", "Docker"],
+    "positions": [
+      {
+        "company": "Infosys",
+        "title": "Software Engineer II",
+        "start": "Mar 2020",
+        "end": null
+      }
+    ],
+    "education": []
+  },
+  {
+    "profile_id": "li-9003",
+    "name": "Karan Mehta",
+    "contact": {
+      "email": "karan.mehta@outlook.com",
+      "phone": "9123456780"
+    },
+    "geo": "Hyderabad, India",
+    "headline": "Frontend Engineer",
+    "links": ["https://linkedin.com/in/karanmehta", "https://github.com/karanm"],
+    "skills": ["javascript", "React", "css"],
+    "positions": [
+      {
+        "company": "Swiggy",
+        "title": "Frontend Engineer",
+        "start": "Jul 2022",
+        "end": "Present"
+      }
+    ],
+    "education": [
+      {
+        "school": "NIT Trichy",
+        "degree": "B.Tech",
+        "field": "Electronics",
+        "end_year": 2021
+      }
+    ]
+  }
+]

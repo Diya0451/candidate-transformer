@@ -1,0 +1,4 @@
+candidate_id,full_name,email,phone,location,headline,skills,years_experience,company,title,start_date,end_date,school,degree,field_of_study,grad_year
+CAND-1001,Aditi Sharma,Aditi.Sharma@gmail.com,9876543210,"Bengaluru, India",Backend Engineer,"nodejs;Python;sql",5,Razorpay,Senior Backend Engineer,Jan 2021,Present,IIT Delhi,B.Tech,Computer Science,2018
+CAND-1002,Rohan Verma,rohan.verma@yahoo.com,+91 98765 12345,"Pune, India",Software Developer,"java; Cpp ;git",3,Infosys,Software Engineer,Mar 2020,Dec 2022,VIT Vellore,B.E,Information Technology,2019
+CAND-1003,,priya123@hotmail.com,,,,"node.js,React",,,,,,,,,
